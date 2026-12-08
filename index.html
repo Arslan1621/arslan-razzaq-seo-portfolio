@@ -2,24 +2,1157 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Arslan Razzaq SEO Portfolio</title>
-    <meta name="description" content="Arslan Razzaq SEO Portfolio — built on Replit. Update this description to reflect the app." />
+    <meta name="description" content="Arslan Razzaq — SEO Manager with 7+ years of experience across B2B, e-commerce, and SaaS. Technical SEO, AEO, GEO, and local SEO, with case studies reporting Search Console and Semrush results." />
     <meta name="robots" content="index, follow" />
     <meta property="og:title" content="Arslan Razzaq SEO Portfolio" />
-    <meta property="og:description" content="Arslan Razzaq SEO Portfolio — built on Replit. Update this description to reflect the app." />
+    <meta property="og:description" content="SEO that grows revenue, not just rankings. 7+ years across B2B, e-commerce, and SaaS — technical SEO, content strategy, link-building, AEO and GEO." />
     <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://arslan-razzaq-seo-portfolio.vercel.app/arslan_razzaq_linkedin_profile_final_1789042524740-BL7Fh-__.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Arslan Razzaq SEO Portfolio" />
-    <meta name="twitter:description" content="Arslan Razzaq SEO Portfolio — built on Replit. Update this description to reflect the app." />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <script type="module" crossorigin src="/index-BzMk-I_I.js"></script>
-    <link rel="stylesheet" crossorigin href="/index-C_tkjeyx.css">
+    <meta name="twitter:description" content="SEO that grows revenue, not just rankings. 7+ years across B2B, e-commerce, and SaaS — technical SEO, content strategy, link-building, AEO and GEO." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #dfe6ef;
+        --hero-from: #c7d3e4;
+        --card: #ffffff;
+        --ink: #0b1220;
+        --muted: #5a6b84;
+        --accent: #2f4bff;
+        --navy: #0a2a9e;
+        --navy-2: #123bc4;
+        --chip: #eef2f8;
+        --line: #d3dcee;
+        --radius: 26px;
+        --radius-case: 30px;
+        --shadow: 0 10px 30px rgba(16, 38, 90, 0.08);
+        --shadow-lg: 0 18px 44px rgba(16, 38, 90, 0.14);
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+      img { max-width: 100%; display: block; }
+      a { color: var(--accent); text-decoration: none; }
+      h1, h2, h3 { line-height: 1.12; margin: 0 0 12px; letter-spacing: -0.02em; }
+      p { margin: 0 0 12px; }
+      .wrap { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+      .eyebrow {
+        display: inline-block;
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--accent);
+        margin-bottom: 10px;
+      }
+      section { padding: 64px 0; }
+      section h2 { font-size: clamp(28px, 4vw, 42px); font-weight: 800; }
+      .lead { color: var(--muted); font-size: 17px; max-width: 720px; }
+
+      /* ---------- Buttons ---------- */
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        background: #0b1220;
+        color: #fff;
+        font-weight: 700;
+        font-size: 15px;
+        padding: 13px 22px;
+        border-radius: 999px;
+        border: none;
+        cursor: pointer;
+        transition: background 0.2s ease, transform 0.2s ease;
+        white-space: nowrap;
+      }
+      .btn:hover { background: var(--accent); transform: translateY(-1px); }
+      .btn-arrow {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 46px;
+        height: 46px;
+        border-radius: 50%;
+        background: #0b1220;
+        color: #fff;
+        font-size: 19px;
+        line-height: 1;
+        flex: 0 0 auto;
+        transition: background 0.2s ease, transform 0.2s ease;
+      }
+      .btn-arrow:hover { background: var(--accent); transform: translateY(-1px); }
+      .btn-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+
+      /* ---------- Nav ---------- */
+      .nav {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        background: rgba(223, 230, 239, 0.88);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.6);
+      }
+      .nav-inner {
+        max-width: 1160px;
+        margin: 0 auto;
+        padding: 14px 24px;
+        display: flex;
+        align-items: center;
+        gap: 28px;
+      }
+      .logo { font-size: 20px; font-weight: 900; color: var(--ink); letter-spacing: -0.02em; }
+      .nav-links { display: flex; gap: 22px; margin-left: auto; }
+      .nav-links a { color: var(--ink); font-weight: 600; font-size: 14.5px; }
+      .nav-links a:hover { color: var(--accent); }
+      .nav .btn { padding: 10px 18px; font-size: 14px; }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        position: relative;
+        overflow: hidden;
+        background: linear-gradient(180deg, var(--hero-from) 0%, var(--bg) 100%);
+        padding: 72px 0 84px;
+      }
+      .hero-bg {
+        position: absolute;
+        right: -10px;
+        bottom: -70px;
+        font-size: clamp(180px, 30vw, 380px);
+        font-weight: 900;
+        line-height: 0.8;
+        letter-spacing: -0.04em;
+        color: rgba(255, 255, 255, 0.5);
+        pointer-events: none;
+        user-select: none;
+      }
+      .hero-grid {
+        position: relative;
+        display: grid;
+        grid-template-columns: 1.05fr 0.95fr;
+        gap: 56px;
+        align-items: center;
+      }
+      .hero h1 { font-size: clamp(40px, 5.4vw, 64px); font-weight: 900; margin: 10px 0 16px; }
+      .hero .greet { font-size: 18px; font-weight: 700; color: var(--navy); margin: 0 0 4px; }
+      .hero .sub { color: #33415c; font-size: 17px; max-width: 560px; }
+      .hero-photo { position: relative; max-width: 420px; margin-left: auto; }
+      .hero-photo .arch {
+        border-radius: 220px 220px 26px 26px;
+        overflow: hidden;
+        box-shadow: var(--shadow-lg);
+        background: #fff;
+      }
+      .hero-photo .arch img { width: 100%; height: 480px; object-fit: cover; object-position: top center; }
+      .pill-float {
+        position: absolute;
+        background: #fff;
+        border-radius: 999px;
+        box-shadow: var(--shadow);
+        padding: 10px 16px;
+        font-size: 13.5px;
+        font-weight: 700;
+        color: var(--ink);
+        animation: drift 5s ease-in-out infinite;
+        z-index: 2;
+      }
+      .pill-float.p1 { top: 64px; left: -38px; }
+      .pill-float.p2 { bottom: 110px; right: -24px; animation-delay: 1.4s; }
+      @keyframes drift {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-9px); }
+      }
+      .stat-card {
+        margin-top: 26px;
+        display: inline-flex;
+        align-items: center;
+        gap: 14px;
+        background: var(--card);
+        border-radius: 20px;
+        box-shadow: var(--shadow);
+        padding: 16px 22px;
+      }
+      .stat-card .num { font-size: 34px; font-weight: 900; color: var(--accent); line-height: 1; }
+      .stat-card .lbl { font-size: 14px; font-weight: 600; color: var(--muted); line-height: 1.35; }
+      .hero-rise { animation: rise 0.7s ease both; }
+      .hero-rise.d2 { animation-delay: 0.12s; }
+      .hero-rise.d3 { animation-delay: 0.24s; }
+      @keyframes rise {
+        from { opacity: 0; transform: translateY(22px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+
+      /* ---------- Reveal on scroll (with safety net) ---------- */
+      .rv { opacity: 0; transform: translateY(26px); transition: opacity 0.55s ease, transform 0.55s ease; }
+      .rv.in { opacity: 1; transform: translateY(0); }
+      .rv-d1 { transition-delay: 90ms; }
+      .rv-d2 { transition-delay: 180ms; }
+      .rv-d3 { transition-delay: 270ms; }
+
+      /* ---------- Cards, chips ---------- */
+      .card {
+        background: var(--card);
+        border-radius: var(--radius);
+        box-shadow: var(--shadow);
+        padding: 28px;
+        transition: transform 0.25s ease, box-shadow 0.25s ease;
+      }
+      .card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+      .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+      .chip {
+        background: var(--chip);
+        color: #22304d;
+        border-radius: 999px;
+        padding: 6px 12px;
+        font-size: 13px;
+        font-weight: 600;
+      }
+      .chip.hot { background: #e3e9ff; color: var(--navy); }
+
+      /* ---------- Timeline ---------- */
+      .timeline { position: relative; margin-top: 36px; padding-left: 28px; }
+      .timeline::before {
+        content: "";
+        position: absolute;
+        left: 7px;
+        top: 8px;
+        bottom: 8px;
+        width: 2px;
+        background: var(--line);
+      }
+      .role { position: relative; margin-bottom: 22px; }
+      .role:last-child { margin-bottom: 0; }
+      .role::before {
+        content: "";
+        position: absolute;
+        left: -28px;
+        top: 26px;
+        width: 16px;
+        height: 16px;
+        border-radius: 50%;
+        background: var(--accent);
+        border: 3px solid #fff;
+        box-shadow: 0 0 0 2px var(--accent);
+      }
+      .role-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 14px; }
+      .role-head h3 { font-size: 21px; margin: 0; }
+      .role-head .co { font-weight: 700; color: var(--navy); }
+      .role-head .dates { color: var(--muted); font-size: 14px; font-weight: 600; }
+      .tag {
+        display: inline-block;
+        background: #e3e9ff;
+        color: var(--navy);
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        border-radius: 999px;
+        padding: 4px 10px;
+      }
+      .role ul { margin: 12px 0 0; padding-left: 20px; color: #33415c; }
+      .role li { margin-bottom: 7px; }
+      .role li::marker { color: var(--accent); }
+
+      /* ---------- Case studies ---------- */
+      .case {
+        position: relative;
+        background: var(--card);
+        border-radius: var(--radius-case);
+        box-shadow: var(--shadow);
+        padding: 30px;
+        margin-bottom: 26px;
+        display: grid;
+        grid-template-columns: 1fr 1.05fr;
+        gap: 30px;
+        align-items: stretch;
+        transition: transform 0.25s ease, box-shadow 0.25s ease;
+      }
+      .case:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+      .case-num {
+        position: absolute;
+        top: 22px;
+        right: 28px;
+        font-size: 54px;
+        font-weight: 900;
+        line-height: 1;
+        color: #e7edf7;
+        letter-spacing: -0.03em;
+      }
+      .case-kind { font-size: 13px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); }
+      .case h3 { font-size: 26px; margin: 8px 0 4px; padding-right: 70px; }
+      .case .ctx { font-weight: 700; color: var(--navy); font-size: 15px; margin-bottom: 10px; }
+      .case .desc { color: #33415c; font-size: 15.5px; }
+      .case-metrics {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 22px;
+        margin: 16px 0;
+        padding: 14px 16px;
+        background: var(--chip);
+        border-radius: 16px;
+      }
+      .case-metrics .m b { display: block; font-size: 20px; color: var(--navy); line-height: 1.15; }
+      .case-metrics .m span { font-size: 12.5px; color: var(--muted); font-weight: 600; }
+      .case-media { position: relative; border-radius: 20px; overflow: hidden; background: #f2f5fa; }
+      .case-media img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: top center;
+        transition: transform 0.35s ease;
+      }
+      .case:hover .case-media img { transform: scale(1.03); }
+      .view-badge {
+        position: absolute;
+        left: 14px;
+        bottom: 14px;
+        background: rgba(11, 18, 32, 0.9);
+        color: #fff;
+        font-size: 12.5px;
+        font-weight: 700;
+        border-radius: 999px;
+        padding: 7px 13px;
+        opacity: 0;
+        transition: opacity 0.25s ease;
+      }
+      .case:hover .view-badge { opacity: 1; }
+      .metric-panel {
+        border-radius: 20px;
+        background: linear-gradient(135deg, var(--accent), var(--navy));
+        color: #fff;
+        padding: 26px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 14px;
+        min-height: 100%;
+      }
+      .metric-panel .big { font-size: 44px; font-weight: 900; line-height: 1; letter-spacing: -0.02em; }
+      .metric-panel .lbl { font-size: 14px; font-weight: 600; color: rgba(255, 255, 255, 0.85); }
+      .metric-panel .rows { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 6px; }
+      .metric-panel .rows div { background: rgba(255, 255, 255, 0.12); border-radius: 12px; padding: 10px 12px; }
+      .metric-panel .rows b { display: block; font-size: 18px; }
+      .metric-panel .rows span { font-size: 12px; color: rgba(255, 255, 255, 0.8); }
+      .disclaimer {
+        margin: 8px 0 0;
+        color: var(--muted);
+        font-size: 13.5px;
+        max-width: 860px;
+      }
+
+      /* ---------- Projects grid ---------- */
+      .proj-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 28px; }
+      .proj {
+        background: var(--card);
+        border-radius: 20px;
+        box-shadow: var(--shadow);
+        padding: 20px 22px;
+        transition: transform 0.25s ease, box-shadow 0.25s ease;
+      }
+      .proj:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+      .proj h3 { font-size: 17px; margin: 0 0 4px; }
+      .proj span { font-size: 13.5px; color: var(--muted); font-weight: 600; }
+      .subhead { font-size: 19px; font-weight: 800; margin: 34px 0 12px; }
+
+      /* ---------- Services ---------- */
+      .svc-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 28px; }
+      .svc h3 { font-size: 19px; margin-bottom: 12px; }
+      .stack-card { grid-column: 1 / -1; }
+      .stack-list { display: flex; flex-wrap: wrap; gap: 10px; }
+      .stack-item {
+        background: var(--navy);
+        color: #fff;
+        font-weight: 700;
+        font-size: 14.5px;
+        border-radius: 12px;
+        padding: 10px 16px;
+      }
+      .focus-row { margin-top: 26px; }
+      .focus-row h3 { font-size: 17px; margin-bottom: 12px; }
+
+      /* ---------- Gains ---------- */
+      .gains { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 28px; }
+      .gain { text-align: center; padding: 26px 14px; }
+      .gain .num { font-size: 40px; font-weight: 900; color: var(--accent); line-height: 1; }
+      .gain .lbl { margin-top: 8px; font-size: 14px; font-weight: 700; color: var(--muted); }
+
+      /* ---------- Education / tools ---------- */
+      .edu-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 28px; }
+      .edu-item { padding: 20px 0; border-bottom: 1px solid var(--line); }
+      .edu-item:last-child { border-bottom: none; }
+      .edu-item h3 { font-size: 18px; margin: 0 0 2px; }
+      .edu-item p { margin: 0; color: var(--muted); font-size: 14.5px; }
+      .tool-list { display: flex; flex-wrap: wrap; gap: 10px; }
+      .tool {
+        background: var(--card);
+        border-radius: 999px;
+        box-shadow: var(--shadow);
+        padding: 9px 16px;
+        font-size: 14px;
+        font-weight: 700;
+      }
+
+      /* ---------- Contact / footer ---------- */
+      .contact-card {
+        background: linear-gradient(135deg, var(--navy), var(--navy-2));
+        color: #fff;
+        border-radius: var(--radius-case);
+        padding: 56px 40px;
+        text-align: center;
+        box-shadow: var(--shadow-lg);
+      }
+      .contact-card h2 { color: #fff; }
+      .contact-card p { color: rgba(255, 255, 255, 0.85); max-width: 620px; margin: 0 auto 26px; }
+      .contact-card .btn { background: #fff; color: var(--ink); }
+      .contact-card .btn:hover { background: var(--accent); color: #fff; }
+      .contact-links { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 18px; }
+      .contact-links a {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        color: #fff;
+        font-weight: 700;
+        border: 1px solid rgba(255, 255, 255, 0.45);
+        border-radius: 999px;
+        padding: 11px 20px;
+        transition: background 0.2s ease;
+      }
+      .contact-links a:hover { background: rgba(255, 255, 255, 0.14); }
+      footer { padding: 34px 0 44px; text-align: center; color: var(--muted); font-size: 14px; }
+
+      @media (max-width: 900px) {
+        .hero-grid { grid-template-columns: 1fr; gap: 40px; }
+        .hero-photo { margin: 0 auto; }
+        .case { grid-template-columns: 1fr; }
+        .proj-grid { grid-template-columns: repeat(2, 1fr); }
+        .svc-grid { grid-template-columns: 1fr; }
+        .gains { grid-template-columns: repeat(2, 1fr); }
+        .edu-grid { grid-template-columns: 1fr; }
+        .nav-links { display: none; }
+        .hero-bg { font-size: 200px; bottom: -30px; }
+        .pill-float.p1 { left: 6px; }
+        .pill-float.p2 { right: 6px; }
+      }
+      @media (max-width: 560px) {
+        section { padding: 48px 0; }
+        .proj-grid { grid-template-columns: 1fr; }
+        .case { padding: 22px; }
+        .case-num { font-size: 42px; }
+        .contact-card { padding: 40px 22px; }
+      }
+    </style>
+    <noscript><style>.rv { opacity: 1 !important; transform: none !important; }</style></noscript>
   </head>
-  <body>
-    <div id="root"></div>
+  <body id="top">
+    <nav class="nav" aria-label="Main navigation">
+      <div class="nav-inner">
+        <a class="logo" href="#top">Arslan Razzaq.</a>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#work">Portfolio</a>
+          <a href="#services">Services</a>
+          <a href="#experience">Experience</a>
+          <a href="#education">Education</a>
+        </div>
+        <a class="btn" href="https://wa.me/923094005511" target="_blank" rel="noopener">Get In Touch</a>
+      </div>
+    </nav>
+
+    <header class="hero" id="about">
+      <div class="hero-bg" aria-hidden="true">SEO</div>
+      <div class="wrap hero-grid">
+        <div>
+          <p class="greet hero-rise">Hey, I&rsquo;m Arslan.</p>
+          <h1 class="hero-rise d2">SEO that grows revenue, not just rankings.</h1>
+          <p class="sub hero-rise d2">SEO Manager &middot; Sheikhupura, Pakistan &middot; 7+ years across B2B, e-commerce, and SaaS &mdash; technical SEO, content strategy, and link-building, plus AEO and GEO so brands stay visible as search moves beyond traditional engines.</p>
+          <div class="btn-row hero-rise d3" style="margin-top: 24px;">
+            <a class="btn" href="https://wa.me/923094005511" target="_blank" rel="noopener">Get In Touch</a>
+            <a class="btn" href="#work">See the case studies</a>
+            <a class="btn-arrow" href="#work" aria-label="See the case studies">&rarr;</a>
+          </div>
+          <div class="stat-card hero-rise d3">
+            <span class="num">7+</span>
+            <span class="lbl">Years of SEO<br />experience</span>
+          </div>
+        </div>
+        <div class="hero-photo hero-rise d2">
+          <div class="arch">
+            <img src="/arslan_razzaq_linkedin_profile_final_1789042524740-BL7Fh-__.png" alt="Arslan Razzaq, SEO Manager" />
+          </div>
+          <span class="pill-float p1">Technical SEO</span>
+          <span class="pill-float p2">AEO &middot; GEO</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="experience">
+        <div class="wrap">
+          <div class="rv">
+            <span class="eyebrow">Experience</span>
+            <h2>Seven years, six roles.</h2>
+            <p class="lead">A progression from SEO specialist and team lead to SEO Manager, working across industries, platforms, markets, and multidisciplinary teams.</p>
+          </div>
+          <div class="timeline">
+            <article class="role card rv">
+              <div class="role-head">
+                <h3>SEO Manager</h3>
+                <span class="co">DEVZIV</span>
+                <span class="dates">Aug 2024 &ndash; Oct 2026</span>
+                <span class="tag">Most recent role</span>
+              </div>
+              <ul>
+                <li>Led a team of 10 SEO specialists across multiple client projects, driving consistent improvements in organic rankings, traffic, and conversions through tailored, data-driven SEO strategies.</li>
+                <li>Oversaw end-to-end SEO operations, including keyword research, content optimization, and link-building, ensuring alignment with client goals and timelines.</li>
+                <li>Collaborated with cross-functional teams and mentored team members in advanced SEO practices, fostering a results-oriented, high-performing environment.</li>
+              </ul>
+            </article>
+            <article class="role card rv">
+              <div class="role-head">
+                <h3>Senior SEO Specialist</h3>
+                <span class="co">Spadasoft</span>
+                <span class="dates">Jul 2023 &ndash; Aug 2024</span>
+              </div>
+              <ul>
+                <li>Served as WordPress Developer and Marketing Strategist, designing, building, and maintaining multiple WordPress sites, including a Chrome extension-based project and several e-commerce vape store websites.</li>
+                <li>Led SEO and digital marketing strategy for key clients: increased Vape Puffs&rsquo; revenue 4&times; through targeted campaigns and optimized site design, grew Ecigstore&rsquo;s revenue 3&times;, and drove a 10&times; revenue increase for WAWCD.</li>
+                <li>Managed keyword research, content writer guidelines, and backlink strategy across all client projects.</li>
+              </ul>
+            </article>
+            <article class="role card rv">
+              <div class="role-head">
+                <h3>Senior SEO Specialist</h3>
+                <span class="co">ITCurves</span>
+                <span class="dates">Nov 2021 &ndash; Aug 2023 &middot; Part-time</span>
+              </div>
+              <ul>
+                <li>Managed SEO for a SaaS-based platform serving trucking and logistics companies, with the USA as the primary target market.</li>
+                <li>Owned the project end-to-end, from keyword research to content writer guidelines and backlink strategy, driving consistent gains in organic traffic and keyword rankings.</li>
+                <li>Managed social media platforms and coordinated directly with developers to implement SEO-driven website changes.</li>
+              </ul>
+            </article>
+            <article class="role card rv">
+              <div class="role-head">
+                <h3>Senior SEO Specialist</h3>
+                <span class="co">Cowork Technologies</span>
+                <span class="dates">Oct 2020 &ndash; Jul 2023</span>
+              </div>
+              <ul>
+                <li>Served as Team Lead for SEO, managing three websites from the ground up, including keyword research, content writer guidelines, and backlink strategy.</li>
+                <li>Led SEO strategy for B2B website Saremco International (vegetable and fodder exports), local e-commerce spice brand Lyallpur Organics, B2B silage export site Agricomplex Pakistan, and local listing site Agrithing.</li>
+                <li>Achieved a 95% increase in Google search rankings, generating substantial lead volume across all managed sites.</li>
+                <li>Managed Google Business Profile (GMB) listings for local SEO, oversaw related WordPress development projects, and managed the company&rsquo;s Alibaba listing and account.</li>
+              </ul>
+            </article>
+            <article class="role card rv">
+              <div class="role-head">
+                <h3>SEO Specialist</h3>
+                <span class="co">DevStrings</span>
+                <span class="dates">Apr 2020 &ndash; Oct 2020</span>
+              </div>
+              <ul>
+                <li>Worked as an SEO Specialist on multifaceted SEO initiatives across an Amazon Affiliate website, mobile apps, and client content platforms.</li>
+                <li>Managed niche research, keyword research, and content writer / backlink guidelines for the full website.</li>
+                <li>Ran Amazon Affiliate marketing campaigns that drove measurable revenue growth, and helped achieve top app store rankings that increased downloads and user engagement.</li>
+              </ul>
+            </article>
+            <article class="role card rv">
+              <div class="role-head">
+                <h3>SEO Specialist</h3>
+                <span class="co">Enzipe</span>
+                <span class="dates">Sep 2019 &ndash; Apr 2020</span>
+              </div>
+              <ul>
+                <li>Worked as an Off-Page SEO Specialist on Prepost SEO &amp; Macro Calculator, collaborating with cross-functional teams to design and execute off-page SEO strategies tailored to each client&rsquo;s goals.</li>
+                <li>Focused on link-building, authority-building, and outreach initiatives to strengthen client search visibility.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="work">
+        <div class="wrap">
+          <div class="rv">
+            <span class="eyebrow">Portfolio</span>
+            <h2>Case studies</h2>
+            <p class="lead">A selection of SEO projects across local, SaaS, e-commerce, and international search. The figures shown are reported outcomes from the supplied project record.</p>
+          </div>
+          <div style="height: 28px;"></div>
+
+          <article class="case rv">
+            <span class="case-num" aria-hidden="true">01</span>
+            <div>
+              <div class="case-kind">Local SEO &middot; AEO &amp; GEO</div>
+              <h3>Toran Accounting</h3>
+              <p class="ctx">Webflow &middot; Local and regional professional services</p>
+              <p class="desc">Full-service SEO (on-page, off-page, technical, local) plus AEO/GEO; rebuilt regional service pages and reformatted advisory content into Q&amp;A for map-pack, featured answers, and AI responses.</p>
+              <div class="case-metrics">
+                <div class="m"><b>3.16K</b><span>Clicks</span></div>
+                <div class="m"><b>844K</b><span>Impressions</span></div>
+                <div class="m"><b>0.4%</b><span>CTR</span></div>
+                <div class="m"><b>9.3</b><span>Avg. position</span></div>
+              </div>
+              <div class="chips">
+                <span class="chip">On-Page</span><span class="chip">Off-Page</span><span class="chip">Technical</span><span class="chip hot">AEO</span><span class="chip hot">GEO</span>
+              </div>
+            </div>
+            <figure class="case-media" style="margin: 0;">
+              <img src="/1_Screenshot_149_1789390479370-CWbXR1m0.png" alt="Google Search Console performance for Toran Accounting showing 3.16K clicks and 844K impressions over three months" loading="lazy" />
+              <span class="view-badge">View screenshot</span>
+            </figure>
+          </article>
+
+          <article class="case rv">
+            <span class="case-num" aria-hidden="true">02</span>
+            <div>
+              <div class="case-kind">Local SEO &middot; AEO &amp; GEO</div>
+              <h3>Wolverine Low Voltage</h3>
+              <p class="ctx">Wix &amp; WordPress &middot; Commercial contracting and security infrastructure</p>
+              <p class="desc">Full-service SEO plus AEO/GEO; built local service-area pages and LocalBusiness schema, map-listing optimization, and regional content quotable in AI answers.</p>
+              <div class="case-metrics">
+                <div class="m"><b>3.49K</b><span>Clicks</span></div>
+                <div class="m"><b>672K</b><span>Impressions</span></div>
+                <div class="m"><b>0.5%</b><span>CTR</span></div>
+                <div class="m"><b>11</b><span>Avg. position</span></div>
+              </div>
+              <div class="chips">
+                <span class="chip">On-Page</span><span class="chip">Off-Page</span><span class="chip">Technical</span><span class="chip hot">AEO</span><span class="chip hot">GEO</span>
+              </div>
+            </div>
+            <figure class="case-media" style="margin: 0;">
+              <img src="/2_Screenshot_148_1789390479371-DmDOPEP8.png" alt="Google Search Console performance for Wolverine Low Voltage showing 3.49K clicks and 672K impressions over three months" loading="lazy" />
+              <span class="view-badge">View screenshot</span>
+            </figure>
+          </article>
+
+          <article class="case rv">
+            <span class="case-num" aria-hidden="true">03</span>
+            <div>
+              <div class="case-kind">E-commerce &middot; AEO &amp; GEO</div>
+              <h3>Baby Blues Care</h3>
+              <p class="ctx">Shopify &middot; Postpartum hair care</p>
+              <p class="desc">Full-service SEO plus AEO/GEO; reorganized Shopify collection and product hierarchies, added product and review schema, and added question-led content blocks for featured-answer and generative-search visibility.</p>
+              <div class="case-metrics">
+                <div class="m"><b>8.53K</b><span>Clicks</span></div>
+                <div class="m"><b>523K</b><span>Impressions</span></div>
+                <div class="m"><b>1.6%</b><span>CTR</span></div>
+                <div class="m"><b>9.3</b><span>Avg. position</span></div>
+              </div>
+              <div class="chips">
+                <span class="chip">On-Page</span><span class="chip">Off-Page</span><span class="chip">Technical</span><span class="chip">Local</span><span class="chip hot">AEO</span><span class="chip hot">GEO</span>
+              </div>
+            </div>
+            <figure class="case-media" style="margin: 0;">
+              <img src="/0_Screenshot_150_1789390479369-Db7O1t62.png" alt="Google Search Console performance for Baby Blues Care showing 8.53K clicks and 523K impressions over three months" loading="lazy" />
+              <span class="view-badge">View screenshot</span>
+            </figure>
+          </article>
+
+          <article class="case rv">
+            <span class="case-num" aria-hidden="true">04</span>
+            <div>
+              <div class="case-kind">B2B SaaS</div>
+              <h3>GET CLUE</h3>
+              <p class="ctx">Custom web application &middot; Fleet and equipment management</p>
+              <p class="desc">Topical clusters and technical restructuring around fleet management, equipment tracking, and Samsara API integration topics, with qualified enterprise demo requests as the commercial objective.</p>
+              <div class="case-metrics">
+                <div class="m"><b>36.3K</b><span>Clicks</span></div>
+                <div class="m"><b>4.79M</b><span>Impressions</span></div>
+                <div class="m"><b>0.8%</b><span>CTR</span></div>
+                <div class="m"><b>11.6</b><span>Avg. position</span></div>
+              </div>
+              <div class="chips">
+                <span class="chip">On-Page</span><span class="chip">Off-Page</span><span class="chip">Technical</span><span class="chip">Local</span>
+              </div>
+            </div>
+            <figure class="case-media" style="margin: 0;">
+              <img src="/3_Screenshot_147_1789390479371-CaA54BvA.png" alt="Google Search Console performance for GET CLUE showing 36.3K clicks and 4.79M impressions over three months" loading="lazy" />
+              <span class="view-badge">View screenshot</span>
+            </figure>
+          </article>
+
+          <article class="case rv">
+            <span class="case-num" aria-hidden="true">05</span>
+            <div>
+              <div class="case-kind">International SEO</div>
+              <h3>Saremco International</h3>
+              <p class="ctx">WordPress &middot; International agricultural export</p>
+              <p class="desc">Developed an international keyword strategy for agricultural importers and buyers, structuring product and export landing pages around technical specifications, commercial intent, and clear buyer journeys.</p>
+              <div class="case-metrics">
+                <div class="m"><b>1.3K</b><span>Organic traffic (Semrush)</span></div>
+                <div class="m"><b>+21%</b><span>Growth</span></div>
+                <div class="m"><b>10</b><span>Authority Score</span></div>
+              </div>
+              <div class="chips">
+                <span class="chip">On-Page</span><span class="chip">Off-Page</span><span class="chip">Technical</span><span class="chip">Local</span>
+              </div>
+            </div>
+            <div class="metric-panel">
+              <div>
+                <div class="big">1.3K</div>
+                <div class="lbl">Organic traffic &middot; Semrush</div>
+              </div>
+              <div class="rows">
+                <div><b>+21%</b><span>Traffic growth</span></div>
+                <div><b>10</b><span>Authority Score</span></div>
+                <div><b>2.2K</b><span>Backlinks</span></div>
+                <div><b>481</b><span>Referring domains</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="case rv">
+            <span class="case-num" aria-hidden="true">06</span>
+            <div>
+              <div class="case-kind">B2B SaaS</div>
+              <h3>WAWCD</h3>
+              <p class="ctx">Custom web infrastructure &middot; WhatsApp utility and marketing software</p>
+              <p class="desc">Combined targeted landing pages, metadata optimization, structured data, SEO, social media marketing, and promotional activity for a WhatsApp utility and marketing software product.</p>
+              <div class="case-metrics">
+                <div class="m"><b>14.4K</b><span>Organic traffic (Semrush)</span></div>
+                <div class="m"><b>+123%</b><span>Growth</span></div>
+                <div class="m"><b>25</b><span>Authority Score</span></div>
+              </div>
+              <div class="chips">
+                <span class="chip">On-Page</span><span class="chip">Off-Page</span><span class="chip">Technical</span><span class="chip">Local</span>
+              </div>
+            </div>
+            <div class="metric-panel">
+              <div>
+                <div class="big">10&times;</div>
+                <div class="lbl">Reported revenue increase</div>
+              </div>
+              <div class="rows">
+                <div><b>14.4K</b><span>Organic traffic</span></div>
+                <div><b>+123%</b><span>Traffic growth</span></div>
+                <div><b>2.9K</b><span>Organic keywords</span></div>
+                <div><b>1.9K</b><span>Backlinks</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="case rv">
+            <span class="case-num" aria-hidden="true">07</span>
+            <div>
+              <div class="case-kind">Local SEO</div>
+              <h3>GMZ Car Rental</h3>
+              <p class="ctx">WordPress &middot; Luxury vehicle rental in Dubai and the UAE</p>
+              <p class="desc">Created location-focused commercial pages for competitive luxury-rental queries, supported by page-speed and mobile-experience improvements for a mobile-led search audience.</p>
+              <div class="case-metrics">
+                <div class="m"><b>7.49K</b><span>Clicks</span></div>
+                <div class="m"><b>3.59M</b><span>Impressions</span></div>
+                <div class="m"><b>0.2%</b><span>CTR</span></div>
+                <div class="m"><b>19.9</b><span>Avg. position</span></div>
+              </div>
+              <div class="chips">
+                <span class="chip">On-Page</span><span class="chip">Off-Page</span><span class="chip">Technical</span>
+              </div>
+            </div>
+            <figure class="case-media" style="margin: 0;">
+              <img src="/0_Screenshot_29_1789390515601-CWUaPZYi.png" alt="Google Search Console performance for GMZ Car Rental showing 7.49K clicks and 3.59M impressions over three months" loading="lazy" />
+              <span class="view-badge">View screenshot</span>
+            </figure>
+          </article>
+          <article class="case rv">
+            <span class="case-num" aria-hidden="true">08</span>
+            <div>
+              <div class="case-kind">B2B &middot; Agriculture</div>
+              <h3>Agricomplex Pakistan</h3>
+              <p class="ctx">WordPress &middot; B2B silage &amp; fodder export, Pakistan</p>
+              <p class="desc">Built full SEO strategy from the ground up at Cowork Technologies around silage and fodder export intent, on-page product and export pages, and authority link-building.</p>
+              <div class="case-metrics">
+                <div class="m"><b>+95%</b><span>Google search rankings (Cowork portfolio growth)</span></div>
+              </div>
+              <div class="chips">
+                <span class="chip">Keyword Research</span><span class="chip">On-Page SEO</span><span class="chip">Off-Page SEO</span><span class="chip">Technical SEO</span><span class="chip">Local SEO</span><span class="chip">Link Building</span><span class="chip">B2B Export SEO</span>
+              </div>
+            </div>
+            <div class="metric-panel">
+              <div>
+                <div class="big">+95%</div>
+                <div class="lbl">Increase in Google search rankings &middot; Cowork portfolio growth</div>
+              </div>
+              <div class="rows">
+                <div><b>B2B</b><span>Silage &amp; fodder export</span></div>
+                <div><b>SEO</b><span>Strategy from the ground up</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="case rv">
+            <span class="case-num" aria-hidden="true">09</span>
+            <div>
+              <div class="case-kind">E-commerce &middot; Local SEO</div>
+              <h3>Lyallpur Organics</h3>
+              <p class="ctx">WordPress &middot; Local e-commerce spice brand, Pakistan</p>
+              <p class="desc">Led SEO and WordPress development: product and category optimisation, local visibility, content guidelines, and backlink strategy.</p>
+              <div class="case-metrics">
+                <div class="m"><b>+95%</b><span>Google search rankings (Cowork portfolio growth)</span></div>
+              </div>
+              <div class="chips">
+                <span class="chip">E-commerce SEO</span><span class="chip">Local SEO</span><span class="chip">On-Page SEO</span><span class="chip">Off-Page SEO</span><span class="chip">Technical SEO</span><span class="chip">WordPress Development</span><span class="chip">Content Strategy</span>
+              </div>
+            </div>
+            <div class="metric-panel">
+              <div>
+                <div class="big">+95%</div>
+                <div class="lbl">Increase in Google search rankings &middot; Cowork portfolio growth</div>
+              </div>
+              <div class="rows">
+                <div><b>E-commerce</b><span>Local spice brand</span></div>
+                <div><b>SEO + Dev</b><span>WordPress development</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="case rv">
+            <span class="case-num" aria-hidden="true">10</span>
+            <div>
+              <div class="case-kind">B2B SaaS</div>
+              <h3>MPOS System</h3>
+              <p class="ctx">SaaS &middot; Mobile Point of Sale (POS) system</p>
+              <p class="desc">SEO program: technical optimisation, product-led POS and retail landing pages, and a content and backlink strategy for retailers and small businesses.</p>
+              <div class="case-metrics">
+                <div class="m"><b>SaaS SEO Program</b><span>Technical SEO &middot; Content &middot; Link Building</span></div>
+              </div>
+              <div class="chips">
+                <span class="chip">Technical SEO</span><span class="chip">On-Page SEO</span><span class="chip">Off-Page SEO</span><span class="chip">Local SEO</span><span class="chip">SaaS SEO</span><span class="chip">Keyword Research</span><span class="chip">Link Building</span>
+              </div>
+            </div>
+            <div class="metric-panel">
+              <div>
+                <div class="big">SaaS SEO</div>
+                <div class="lbl">Program &middot; Technical SEO &middot; Content &middot; Link Building</div>
+              </div>
+              <div class="rows">
+                <div><b>POS</b><span>Mobile point of sale</span></div>
+                <div><b>Retail</b><span>Small-business audience</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="case rv">
+            <span class="case-num" aria-hidden="true">11</span>
+            <div>
+              <div class="case-kind">SaaS &middot; Logistics</div>
+              <h3>HorizonGo</h3>
+              <p class="ctx">SaaS &middot; Logistics &amp; transportation platform</p>
+              <p class="desc">Top CV SEO project: fleet and transportation keyword strategy, topical clusters, technical restructuring, and authority building.</p>
+              <div class="case-metrics">
+                <div class="m"><b>SaaS SEO Program</b><span>Logistics SEO &middot; Content Clusters &middot; Technical SEO</span></div>
+              </div>
+              <div class="chips">
+                <span class="chip">Logistics SEO</span><span class="chip">Keyword Research</span><span class="chip">Content Strategy</span><span class="chip">Technical SEO</span><span class="chip">On-Page SEO</span><span class="chip">Off-Page SEO</span><span class="chip">Local SEO</span>
+              </div>
+            </div>
+            <div class="metric-panel">
+              <div>
+                <div class="big">Logistics SEO</div>
+                <div class="lbl">Program &middot; Content Clusters &middot; Technical SEO</div>
+              </div>
+              <div class="rows">
+                <div><b>Fleet</b><span>Transportation keywords</span></div>
+                <div><b>Topical</b><span>Clusters &amp; restructuring</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="case rv">
+            <span class="case-num" aria-hidden="true">12</span>
+            <div>
+              <div class="case-kind">Education &middot; AEO &amp; GEO</div>
+              <h3>Viva Phonics</h3>
+              <p class="ctx">Education &middot; Children&rsquo;s phonics &amp; early reading</p>
+              <p class="desc">Full-service SEO + AEO/GEO: parent and teacher-intent keyword research, learning content, and lessons written as direct answers for featured and AI answers.</p>
+              <div class="case-metrics">
+                <div class="m"><b>Education SEO</b><span>AEO &middot; GEO &middot; On-Page &middot; Off-Page &middot; Technical &middot; Local SEO</span></div>
+              </div>
+              <div class="chips">
+                <span class="chip">Education SEO</span><span class="chip hot">AEO</span><span class="chip hot">GEO</span><span class="chip">On-Page SEO</span><span class="chip">Off-Page SEO</span><span class="chip">Technical SEO</span><span class="chip">Local SEO</span><span class="chip">Content Strategy</span><span class="chip">Keyword Research</span>
+              </div>
+            </div>
+            <div class="metric-panel">
+              <div>
+                <div class="big">AEO &middot; GEO</div>
+                <div class="lbl">Education SEO &middot; On-Page &middot; Off-Page &middot; Technical &middot; Local SEO</div>
+              </div>
+              <div class="rows">
+                <div><b>Phonics</b><span>Children&rsquo;s early reading</span></div>
+                <div><b>Direct answers</b><span>Featured &amp; AI answers</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="case rv">
+            <span class="case-num" aria-hidden="true">13</span>
+            <div>
+              <div class="case-kind">SaaS &middot; Monitoring</div>
+              <h3>Sirix Monitoring</h3>
+              <p class="ctx">SaaS &middot; Server &amp; website monitoring</p>
+              <p class="desc">SEO for monitoring SaaS: technical SEO, server-monitoring, uptime, and performance landing pages, plus content and backlinks for a technical B2B audience.</p>
+              <div class="case-metrics">
+                <div class="m"><b>SaaS SEO Program</b><span>Technical SEO &middot; B2B SaaS &middot; Link Building</span></div>
+              </div>
+              <div class="chips">
+                <span class="chip">Technical SEO</span><span class="chip">On-Page SEO</span><span class="chip">Off-Page SEO</span><span class="chip">Local SEO</span><span class="chip">SaaS SEO</span><span class="chip">B2B SEO</span><span class="chip">Link Building</span>
+              </div>
+            </div>
+            <div class="metric-panel">
+              <div>
+                <div class="big">B2B SaaS</div>
+                <div class="lbl">Program &middot; Technical SEO &middot; B2B SaaS &middot; Link Building</div>
+              </div>
+              <div class="rows">
+                <div><b>Monitoring</b><span>Servers &amp; websites</span></div>
+                <div><b>Technical</b><span>B2B audience</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="case rv">
+            <span class="case-num" aria-hidden="true">14</span>
+            <div>
+              <div class="case-kind">Local SEO &middot; AEO &amp; GEO</div>
+              <h3>Affordable Junk Removal Idaho</h3>
+              <p class="ctx">Local Services &middot; Junk removal, Idaho, USA</p>
+              <p class="desc">Full-service SEO + AEO/GEO: service and service-area pages, GBP optimisation, LocalBusiness schema, map-pack visibility, and direct-answer content.</p>
+              <div class="case-metrics">
+                <div class="m"><b>Local SEO Program</b><span>AEO &middot; GEO &middot; Service-Area Pages &middot; GBP &middot; Local Schema</span></div>
+              </div>
+              <div class="chips">
+                <span class="chip">Local SEO</span><span class="chip hot">AEO</span><span class="chip hot">GEO</span><span class="chip">On-Page SEO</span><span class="chip">Off-Page SEO</span><span class="chip">Technical SEO</span><span class="chip">Google Business Profile</span><span class="chip">Service-Area Pages</span><span class="chip">Local Schema</span>
+              </div>
+            </div>
+            <div class="metric-panel">
+              <div>
+                <div class="big">Local SEO</div>
+                <div class="lbl">Program &middot; AEO &middot; GEO &middot; Service-Area Pages &middot; GBP &middot; Local Schema</div>
+              </div>
+              <div class="rows">
+                <div><b>Map-pack</b><span>Local visibility</span></div>
+                <div><b>GBP</b><span>Profile optimisation</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="case rv">
+            <span class="case-num" aria-hidden="true">15</span>
+            <div>
+              <div class="case-kind">Local SEO</div>
+              <h3>Neuroglow</h3>
+              <p class="ctx">Local SEO &middot; On-Page &middot; Off-Page &middot; Technical SEO</p>
+              <p class="desc">Local SEO program: on-page, off-page authority, and technical foundations for local visibility.</p>
+              <div class="case-metrics">
+                <div class="m"><b>Local SEO Program</b><span>Local SEO &middot; On-Page &middot; Off-Page &middot; Technical SEO</span></div>
+              </div>
+              <div class="chips">
+                <span class="chip">Local SEO</span><span class="chip">On-Page SEO</span><span class="chip">Off-Page SEO</span><span class="chip">Technical SEO</span>
+              </div>
+            </div>
+            <div class="metric-panel">
+              <div>
+                <div class="big">Local SEO</div>
+                <div class="lbl">Program &middot; Local SEO &middot; On-Page &middot; Off-Page &middot; Technical SEO</div>
+              </div>
+              <div class="rows">
+                <div><b>On-page</b><span>Local foundations</span></div>
+                <div><b>Off-page</b><span>Authority building</span></div>
+              </div>
+            </div>
+          </article>
+
+          <p class="disclaimer rv">Performance figures are reported project outcomes from supplied Google Search Console and Semrush reports; validate them against the relevant records before using them as formal evidence.</p>
+        </div>
+      </section>
+      <section id="projects">
+        <div class="wrap">
+          <div class="rv">
+            <span class="eyebrow">Selected Projects</span>
+            <h2>Top SEO and development projects from the CV</h2>
+          </div>
+          <div class="proj-grid">
+            <div class="proj rv"><h3>Saremco International</h3><span>B2B &middot; Exports</span></div>
+            <div class="proj rv"><h3>Prepost SEO</h3><span>SEO Tools</span></div>
+            <div class="proj rv"><h3>Agricomplex Pakistan</h3><span>B2B &middot; Agriculture</span></div>
+            <div class="proj rv"><h3>Lyallpur Organics</h3><span>E-commerce &middot; Local</span></div>
+            <div class="proj rv"><h3>HorizonGo</h3><span>SaaS &middot; Logistics</span></div>
+            <div class="proj rv"><h3>Vape Puffs</h3><span>E-commerce</span></div>
+            <div class="proj rv"><h3>EcigStoreUK</h3><span>E-commerce</span></div>
+            <div class="proj rv"><h3>WAWCD</h3><span>Campaigns</span></div>
+            <div class="proj rv"><h3>GetClue</h3><span>Project</span></div>
+            <div class="proj rv"><h3>Viva Phonics</h3><span>Education</span></div>
+            <div class="proj rv"><h3>Sirix Monitoring</h3><span>SaaS &middot; Monitoring</span></div>
+            <div class="proj rv"><h3>Neuroglow</h3><span>Local SEO</span></div>
+            <div class="proj rv"><h3>GMZ Car Rental</h3><span>Automotive &middot; Rental</span></div>
+          </div>
+          <h3 class="subhead rv">Development projects</h3>
+          <div class="chips rv">
+            <span class="chip">Ahmed Jahanzeb</span><span class="chip">Lyallpur Organics</span><span class="chip">Spadasoft</span><span class="chip">ZR Technologies</span><span class="chip">Essential Hoodies UK</span><span class="chip">Vape Puffs</span><span class="chip">EcigStoreUK</span><span class="chip">ZR Engineering</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="services">
+        <div class="wrap">
+          <div class="rv">
+            <span class="eyebrow">Services</span>
+            <h2>SEO services built for growth</h2>
+            <p class="lead">On-page, off-page, technical, and local SEO on every engagement &mdash; plus AEO and GEO where brands need to be quoted by AI answers.</p>
+          </div>
+          <div class="svc-grid">
+            <div class="card rv">
+              <h3>Technical SEO</h3>
+              <div class="chips">
+                <span class="chip">Search Engine Optimization</span><span class="chip">Local SEO</span><span class="chip">Parasite SEO</span>
+              </div>
+            </div>
+            <div class="card rv">
+              <h3>AEO &amp; GEO</h3>
+              <div class="chips">
+                <span class="chip">Answer Engine Optimization (AEO)</span><span class="chip">Generative Engine Optimization (GEO)</span><span class="chip">AI Integrations</span>
+              </div>
+            </div>
+            <div class="card rv">
+              <h3>Growth &amp; Channels</h3>
+              <div class="chips">
+                <span class="chip">Search Engine Marketing</span><span class="chip">Google Ads / PPC</span><span class="chip">Amazon Affiliate Marketing</span><span class="chip">Social Media Management</span><span class="chip">WordPress Development</span><span class="chip">Shopify Development</span>
+              </div>
+            </div>
+            <div class="card stack-card rv">
+              <h3>Platform SEO &amp; Development Stack</h3>
+              <div class="stack-list">
+                <span class="stack-item">Shopify SEO</span>
+                <span class="stack-item">Wix SEO</span>
+                <span class="stack-item">Webflow SEO</span>
+                <span class="stack-item">Custom Website SEO</span>
+                <span class="stack-item">Next.js</span>
+                <span class="stack-item">React</span>
+                <span class="stack-item">PHP</span>
+              </div>
+            </div>
+          </div>
+          <div class="focus-row rv">
+            <h3>Current focus areas</h3>
+            <div class="chips">
+              <span class="chip">Technical SEO</span><span class="chip hot">AEO</span><span class="chip hot">GEO</span><span class="chip">E-commerce SEO</span><span class="chip">SaaS SEO</span><span class="chip">Local SEO</span><span class="chip">Shopify SEO</span><span class="chip">Wix SEO</span><span class="chip">Webflow SEO</span><span class="chip">Custom Website SEO</span><span class="chip">Next.js</span><span class="chip">React</span><span class="chip">PHP</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="results">
+        <div class="wrap">
+          <div class="rv">
+            <span class="eyebrow">Results</span>
+            <h2>Revenue and ranking gains from the CV</h2>
+          </div>
+          <div class="gains">
+            <div class="card gain rv"><div class="num">10&times;</div><div class="lbl">WAWCD revenue increase</div></div>
+            <div class="card gain rv"><div class="num">4&times;</div><div class="lbl">Vape Puffs revenue increase</div></div>
+            <div class="card gain rv"><div class="num">3&times;</div><div class="lbl">Ecigstore revenue increase</div></div>
+            <div class="card gain rv"><div class="num">+95%</div><div class="lbl">Cowork Google search rankings</div></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="education">
+        <div class="wrap">
+          <div class="rv">
+            <span class="eyebrow">Education</span>
+            <h2>Education &amp; credentials</h2>
+          </div>
+          <div class="edu-grid">
+            <div class="card rv">
+              <div class="edu-item">
+                <h3>Bachelor of Agricultural Sciences</h3>
+                <p>University of Agriculture, Pakistan &middot; 2015&ndash;2019</p>
+              </div>
+              <div class="edu-item">
+                <h3>FSc Pre-Medical</h3>
+                <p>Govt. Postgraduate College, Pakistan &middot; 2013&ndash;2015</p>
+              </div>
+              <div class="edu-item">
+                <h3>Matriculation</h3>
+                <p>Govt. High School, Pakistan &middot; 2013</p>
+              </div>
+            </div>
+            <div class="card rv">
+              <h3 style="font-size: 19px;">Certifications</h3>
+              <div class="chips" style="margin-bottom: 20px;">
+                <span class="chip">Project Management Professional (PMP)</span><span class="chip">Content Marketing Certification</span><span class="chip">Google My Business Certification</span>
+              </div>
+              <h3 style="font-size: 19px;">Tools I use</h3>
+              <div class="tool-list">
+                <span class="tool">Ahrefs</span><span class="tool">SEMrush</span><span class="tool">Screaming Frog</span><span class="tool">Sitebulb</span><span class="tool">Surfer SEO</span><span class="tool">Google Search Console</span><span class="tool">Google Analytics (GA4)</span><span class="tool">Data Studio</span><span class="tool">Google Keyword Planner</span><span class="tool">ChatGPT</span><span class="tool">Claude</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="wrap">
+          <div class="contact-card rv">
+            <span class="eyebrow" style="color: rgba(255,255,255,0.85);">Let&rsquo;s Talk</span>
+            <h2>Let&rsquo;s grow your organic revenue.</h2>
+            <p>Seven years, six roles, and results up to 10&times; revenue &mdash; I&rsquo;m available for SEO leadership, audits, and consulting.</p>
+            <div class="btn-row" style="justify-content: center;">
+              <a class="btn" href="mailto:arslan6591@gmail.com">arslan6591@gmail.com</a>
+              <a class="btn-arrow" href="mailto:arslan6591@gmail.com" aria-label="Email Arslan">&rarr;</a>
+            </div>
+            <div class="contact-links">
+              <a href="tel:+923094005511">+92 309 4005511</a>
+              <a href="https://wa.me/923094005511" target="_blank" rel="noopener">WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <p>Arslan Razzaq &mdash; SEO Manager &middot; Sheikhupura, Pakistan</p>
+      </div>
+    </footer>
+
+    <script>
+      // Scroll-reveal with a safety net: nothing may stay hidden.
+      (function () {
+        var els = Array.prototype.slice.call(document.querySelectorAll(".rv"));
+        function revealAll() {
+          els.forEach(function (el) { el.classList.add("in"); });
+        }
+        if (!("IntersectionObserver" in window)) {
+          revealAll();
+          return;
+        }
+        var io = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("in");
+                io.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
+        );
+        els.forEach(function (el) { io.observe(el); });
+        // Safety net: reveal everything after 1.5s even if the observer
+        // never fires (e.g. odd scroll positions, slow rendering).
+        setTimeout(revealAll, 1500);
+      })();
+    </script>
   </body>
 </html>
